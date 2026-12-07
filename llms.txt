@@ -24,6 +24,6 @@ Mais importante do que outro brainstorming é ter cliente pagando.
 - Mesa de Trabalho Zero to First: toolkit com IA para ir do zero ao primeiro cliente pagante, em pagamento único de R$ 47.
 
 ## Links
-- Site: https://miguelsnahas-ai.github.io/
-- Método Zero to First e Mesa de Trabalho: https://miguelsnahas-ai.github.io/zero-to-first/
+- Site: https://miguelnahas.vercel.app/
+- Método Zero to First e Mesa de Trabalho: https://miguelnahas.vercel.app/zero-to-first/
 - LinkedIn: https://www.linkedin.com/in/miguelnahas/

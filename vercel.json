@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/zero-to-first", "destination": "/zero-to-first/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/zero-to-first/", "destination": "https://mesa-de-trabalho.vercel.app/" },
+    { "source": "/zero-to-first/:path*", "destination": "https://mesa-de-trabalho.vercel.app/:path*" }
+  ]
+}
